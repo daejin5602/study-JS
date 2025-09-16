@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Simple Example</title>
+</head>
+<body>
+    <h1 id="pageTitle" class="first">Hello World!</h1>
+    <h1 id="pageTitle">Hello World!</h1>
+
+    <script>
+        // getElemnetById
+        // const pageTitle = document.getElementById('pageTitle');
+
+        // querySelector
+        // const pageTitle = document.querySelector('h1');
+
+        // querySelectorAll
+        // const pageTitle = document.querySelectorAll('h1');
+        // console.log(pageTitle);
+
+        // getElementsByClassName 
+        // const PageTitle = document.getElementsByClassName('first');
+        // console.log(pageTitle);
+
+        // getElemnetsByTagName
+        const pageTitle = document.getElementsByTagName('h1')
+        console.log(pageTitle);
+
+        // 조작하기
+        pageTitle[0].textContent = "안녕 세상아!"
+        //  pageTitle[1].textContent = "안녕 세상아!"
+        // pageTitle[0].textContent = "안녕 세상아!"
+    </script>
+</body>
+</html>
+
+<!-- querySelector는 CSS 선택자를 사용하여 첫 번째 일치하는 요소를 반환한다. -->
+<!-- querySelectorAll은 CSS 선택자와 일치하는 모든 요소를 NodeList로 반환한다. -->
+<!-- getElementsByClassName 을 활용하여 클래스 이름으로 요소를 선택할 수 있다. -->
+<!-- getElementsByTagName 을 활용하여 태그 이름으로 요소를 선택할 수 있다. -->
